@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>法讯雷达 | 官方法律资讯更新</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="法讯雷达首页">
+        <span class="brand-mark">法</span>
+        <span>
+          <strong>法讯雷达</strong>
+          <small>最高法 · 全国人大官方资讯</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="站内导航">
+        <a href="#updates">最新资讯</a>
+        <a href="#briefing">要点简报</a>
+        <a href="#sources">官方来源</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">更新至 <span id="updatedAt">2026-05-01</span></p>
+          <h1>把最高法与全国人大的最新法律动态，整理成一眼能用的资讯台。</h1>
+          <p class="hero-text">
+            聚焦司法解释、典型案例、立法计划、法律通过与施行节点。所有条目均保留官方原文入口，方便律师、产品、运营和研究人员继续核验。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#updates">查看最新资讯</a>
+            <a class="secondary-link" href="#briefing">阅读今日简报</a>
+          </div>
+        </div>
+        <aside class="signal-panel" aria-label="法律资讯概览">
+          <div class="signal-header">
+            <span>今日观察</span>
+            <strong id="totalCount">0</strong>
+          </div>
+          <div class="meter">
+            <span style="--value: 82%"></span>
+          </div>
+          <div class="signal-grid">
+            <div>
+              <small>重点主题</small>
+              <strong>行政诉讼</strong>
+            </div>
+            <div>
+              <small>近期施行</small>
+              <strong>2026-05-01</strong>
+            </div>
+          </div>
+          <div class="document-stack" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="dashboard" aria-label="资讯仪表盘">
+        <div class="stat">
+          <span id="courtCount">0</span>
+          <p>最高人民法院资讯</p>
+        </div>
+        <div class="stat">
+          <span id="npcCount">0</span>
+          <p>全国人大资讯</p>
+        </div>
+        <div class="stat">
+          <span id="effectiveSoon">0</span>
+          <p>含施行或推进节点</p>
+        </div>
+      </section>
+
+      <section id="updates" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Latest Updates</p>
+            <h2>最新法律资讯</h2>
+          </div>
+          <div class="controls" role="group" aria-label="筛选来源">
+            <button class="filter is-active" type="button" data-source="all">全部</button>
+            <button class="filter" type="button" data-source="最高人民法院">最高法</button>
+            <button class="filter" type="button" data-source="全国人大">全国人大</button>
+          </div>
+        </div>
+        <div id="newsList" class="news-list"></div>
+      </section>
+
+      <section id="briefing" class="briefing">
+        <div>
+          <p class="eyebrow">Daily Briefing</p>
+          <h2>今日要点简报</h2>
+        </div>
+        <div id="briefingList" class="briefing-list"></div>
+      </section>
+
+      <section id="sources" class="section sources">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Official Sources</p>
+            <h2>官方来源入口</h2>
+          </div>
+        </div>
+        <div class="source-grid">
+          <a href="https://www.court.gov.cn/" target="_blank" rel="noreferrer">
+            <span>最高人民法院</span>
+            <strong>court.gov.cn</strong>
+          </a>
+          <a href="https://www.npc.gov.cn/" target="_blank" rel="noreferrer">
+            <span>中国人大网</span>
+            <strong>npc.gov.cn</strong>
+          </a>
+          <a href="https://v.npc.gov.cn/" target="_blank" rel="noreferrer">
+            <span>全国人大视频频道</span>
+            <strong>v.npc.gov.cn</strong>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>本站为资讯聚合与核验辅助页面，具体法律适用以官方文本和有效法律文件为准。</p>
+    </footer>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
